@@ -1,0 +1,4 @@
+# Aggiungi qui le app del produttore (TCL, Hisense, Xiaomi, Philips...) che vuoi togliere.
+# Per vedere i nomi: menu dello script -> "Elenca app installate".
+# Una per riga, es:
+# com.esempio.appinutile   # descrizione

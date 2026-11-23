@@ -1,0 +1,14 @@
+# App che si possono togliere senza perdere funzioni utili.
+# Formato: nome.pacchetto  # descrizione
+# Restano SEMPRE: Assistente vocale, Chromecast integrato, Play Store,
+# telecomando da telefono, ingressi HDMI, impostazioni.
+com.google.android.youtube.tvmusic          # YouTube Music
+com.google.android.play.games               # Google Play Giochi (non serve per i giochi Android)
+com.google.android.feedback                 # Invio feedback a Google
+com.google.android.tvtutorials              # Tutorial iniziali
+com.google.android.tvrecommendations        # Pubblicità/raccomandazioni nella home
+com.google.android.leanbacklauncher.recommendations # Raccomandazioni (Android TV vecchie)
+com.google.android.apps.tv.dreamx           # Salvaschermo Google TV con foto/consigli
+com.google.android.backdrop                 # Salvaschermo Android TV
+com.android.printspooler                    # Servizio di stampa
+com.android.dreams.basic                    # Salvaschermo base
