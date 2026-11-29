@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pompa di calore o caldaia a gas: quale conviene? Calcolo costi | ConsumoChiaro</title>
+<meta name="description" content="Confronta il costo del riscaldamento con pompa di calore e caldaia a gas: parti dai metri cubi di gas in bolletta e scopri quanto spenderesti all'anno con ciascuna.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Consumo<span>Chiaro</span></a>
+  <nav>
+    <a href="elettrodomestici.html">Elettrodomestici</a>
+    <a href="condizionatore.html">Condizionatore</a>
+    <a href="auto-elettrica.html">Auto elettrica</a>
+    <a href="pompa-di-calore.html">Pompa di calore</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <h1>Pompa di calore o caldaia a gas: quanto costa riscaldare casa</h1>
+  <p class="lead">Parti dal gas che consumi oggi per il riscaldamento: il calcolatore stima quanto spenderesti per produrre lo stesso calore con una pompa di calore.</p>
+
+  <form id="f" class="card">
+    <div class="row">
+      <div>
+        <label for="smc">Gas per riscaldamento <span class="hint">(Smc all'anno)</span></label>
+        <input id="smc" type="number" inputmode="decimal" min="0" step="any" value="1000">
+      </div>
+      <div>
+        <label for="pg">Prezzo gas <span class="hint">(€/Smc, tutto compreso)</span></label>
+        <input id="pg" type="number" inputmode="decimal" min="0" step="0.01" value="1.10">
+      </div>
+      <div>
+        <label for="rend">Rendimento caldaia <span class="hint">(%)</span></label>
+        <input id="rend" type="number" inputmode="decimal" min="0" step="any" value="95">
+      </div>
+      <div>
+        <label for="pci">Energia del gas <span class="hint">(kWh per Smc)</span></label>
+        <input id="pci" type="number" inputmode="decimal" min="0" step="0.1" value="9.5">
+      </div>
+      <div>
+        <label for="scop">Efficienza pompa di calore <span class="hint">(SCOP)</span></label>
+        <input id="scop" type="number" inputmode="decimal" min="0" step="0.1" value="3.5">
+      </div>
+      <div>
+        <label for="pe">Prezzo energia elettrica <span class="hint">(€/kWh)</span></label>
+        <input id="pe" type="number" inputmode="decimal" min="0" step="0.01" value="0.28">
+      </div>
+    </div>
+
+    <div class="results" aria-live="polite">
+      <div><small>Caldaia a gas, all'anno</small><b id="r-gas">–</b></div>
+      <div><small>Pompa di calore, all'anno</small><b id="r-hp">–</b></div>
+      <div><small id="l-diff">Differenza annua</small><b id="r-diff">–</b></div>
+      <div><small>Calore richiesto</small><b id="r-heat">–</b></div>
+      <div><small>Elettricità della pompa</small><b id="r-kwh">–</b></div>
+      <div><small>SCOP di pareggio</small><b id="r-even">–</b></div>
+    </div>
+    <p class="note">Tutti i valori inseriti sono indicativi e modificabili: i prezzi di 1,10 €/Smc e 0,28 €/kWh non sono dati ufficiali né aggiornati, sostituiscili con quelli della tua bolletta (totale pagato diviso consumo). La stima riguarda solo il riscaldamento: non include costi fissi, quote di potenza, acqua calda sanitaria, installazione o manutenzione.</p>
+  </form>
+
+  <h2>Come si calcola il confronto</h2>
+  <p>Il punto di partenza è il calore che la tua casa richiede in un inverno. Si ricava dal gas: <b>Smc consumati × energia contenuta in un Smc × rendimento della caldaia</b>. Un metro cubo standard di metano contiene circa 9,5 kWh di energia utilizzabile (potere calorifico inferiore), ma solo una parte arriva ai termosifoni, in base al rendimento della caldaia.</p>
+  <p>La pompa di calore produce lo stesso calore consumando elettricità: i kWh elettrici si ottengono dividendo il calore richiesto per lo <b>SCOP</b>, cioè quante unità di calore la macchina produce in media nella stagione per ogni unità di elettricità. Il costo è infine kWh elettrici × prezzo dell'energia.</p>
+  <p>Esempio con i valori predefiniti: 1000 Smc × 9,5 kWh × 95% = 9025 kWh di calore. Con la caldaia spendi 1000 × 1,10 = 1100 € all'anno. La pompa di calore con SCOP 3,5 consuma 9025 ÷ 3,5 ≈ 2579 kWh, che a 0,28 €/kWh costano circa 722 €: la differenza è di circa 378 € all'anno.</p>
+  <p>Lo <b>SCOP di pareggio</b> indica l'efficienza minima oltre la quale la pompa di calore costa meno della caldaia, a parità di prezzi inseriti. Si calcola dividendo il prezzo dell'elettricità per il costo di un kWh di calore prodotto con il gas: se il tuo impianto stagionale resterebbe sotto quella soglia, il gas resta più conveniente.</p>
+
+  <h2>Consigli pratici</h2>
+  <p>Usa i consumi di almeno un inverno intero: in bolletta trovi gli Smc del periodo, e se il gas serve anche per cucina e acqua calda togli una stima di quella parte. Lo SCOP reale dipende molto dalla temperatura dell'acqua di mandata: con pavimento radiante o termosifoni ben dimensionati che lavorano a bassa temperatura l'efficienza è più alta, mentre con radiatori piccoli che richiedono acqua molto calda scende. Anche il clima conta: nelle zone più fredde lo SCOP stagionale tende a essere più basso. Prima di cambiare impianto, migliorare isolamento e serramenti riduce il calore richiesto e quindi la spesa con qualunque generatore. Se hai o pensi di installare pannelli fotovoltaici, una parte dell'elettricità può essere autoprodotta, ma d'inverno la produzione è minore.</p>
+
+  <h2>Domande frequenti</h2>
+  <details><summary>Che differenza c'è tra COP e SCOP?</summary>
+    <p>Il COP misura l'efficienza in una singola condizione di prova, con temperature fisse. Lo SCOP è un valore medio stagionale, che tiene conto delle diverse temperature esterne durante l'inverno: per stimare una spesa annua è il dato più adatto.</p></details>
+  <details><summary>Quale rendimento inserisco per la mia caldaia?</summary>
+    <p>Come ordine di grandezza, una caldaia a condensazione ben regolata lavora intorno al 95–100% (riferito al potere calorifico inferiore), una caldaia tradizionale meno recente spesso tra 80 e 90%. Se non lo conosci, prova entrambi i valori e osserva quanto cambia il risultato.</p></details>
+  <details><summary>Il risultato tiene conto dei costi fissi in bolletta?</summary>
+    <p>No. Il calcolo confronta solo l'energia usata per il riscaldamento. Se passi del tutto all'elettrico potresti eliminare le quote fisse del gas, ma potresti anche dover aumentare la potenza del contatore elettrico: sono voci da verificare con il tuo fornitore.</p></details>
+</main>
+
+<footer class="site"><div class="wrap">
+  © <span id="year"></span> ConsumoChiaro · I risultati sono stime indicative e non sostituiscono la lettura della bolletta. · <a href="privacy.html">Privacy e cookie</a>
+</div></footer>
+<script src="common.js"></script>
+<script>
+live('f', () => {
+  const smc = val('smc'), pg = val('pg'), pe = val('pe');
+  const rend = val('rend') / 100, pci = val('pci'), scop = val('scop');
+  const heat = smc * pci * rend;            // kWh di calore richiesti
+  const costGas = smc * pg;
+  const kwhEl = scop > 0 ? heat / scop : 0;
+  const costHp = kwhEl * pe;
+  const diff = costGas - costHp;
+  const heatCostGas = pci * rend > 0 ? pg / (pci * rend) : 0; // €/kWh di calore col gas
+  put('r-gas', euro.format(costGas));
+  put('r-hp', scop > 0 ? euro.format(costHp) : '–');
+  if (scop > 0) {
+    put('l-diff', diff >= 0 ? 'Risparmio con pompa di calore' : 'Maggior costo con pompa di calore');
+    put('r-diff', euro.format(Math.abs(diff)));
+  } else {
+    put('l-diff', 'Differenza annua');
+    put('r-diff', '–');
+  }
+  put('r-heat', num(heat, 0) + ' kWh');
+  put('r-kwh', scop > 0 ? num(kwhEl, 0) + ' kWh' : '–');
+  put('r-even', heatCostGas > 0 ? num(pe / heatCostGas, 1) : '–');
+});
+</script>
+</body>
+</html>
