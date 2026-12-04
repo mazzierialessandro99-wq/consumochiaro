@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Scaldabagno elettrico o a gas: quale conviene? Calcolo costi | ConsumoChiaro</title>
+<meta name="description" content="Quanto costa scaldare l'acqua con lo scaldabagno elettrico rispetto a quello a gas? Inserisci litri al giorno e prezzi della bolletta e confronta la spesa annua.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Consumo<span>Chiaro</span></a>
+  <nav>
+    <a href="elettrodomestici.html">Elettrodomestici</a>
+    <a href="condizionatore.html">Condizionatore</a>
+    <a href="auto-elettrica.html">Auto elettrica</a>
+    <a href="pompa-di-calore.html">Pompa di calore</a>
+    <a href="scaldabagno.html">Scaldabagno</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <h1>Scaldabagno elettrico o a gas: quanto costa l'acqua calda</h1>
+  <p class="lead">Indica quanta acqua calda usi ogni giorno e a che temperatura: il calcolatore stima la spesa annua con uno scaldabagno elettrico e con uno a gas.</p>
+
+  <form id="f" class="card">
+    <div class="row">
+      <div>
+        <label for="litri">Acqua calda al giorno <span class="hint">(litri)</span></label>
+        <input id="litri" type="number" inputmode="decimal" min="0" step="any" value="150">
+      </div>
+      <div>
+        <label for="tin">Temperatura acqua in ingresso <span class="hint">(°C)</span></label>
+        <input id="tin" type="number" inputmode="decimal" step="any" value="15">
+      </div>
+      <div>
+        <label for="tout">Temperatura acqua calda <span class="hint">(°C)</span></label>
+        <input id="tout" type="number" inputmode="decimal" min="0" step="any" value="40">
+      </div>
+      <div>
+        <label for="rel">Rendimento scaldabagno elettrico <span class="hint">(%, con dispersioni)</span></label>
+        <input id="rel" type="number" inputmode="decimal" min="0" step="any" value="90">
+      </div>
+      <div>
+        <label for="pe">Prezzo energia elettrica <span class="hint">(€/kWh)</span></label>
+        <input id="pe" type="number" inputmode="decimal" min="0" step="0.01" value="0.28">
+      </div>
+      <div>
+        <label for="rgas">Rendimento scaldabagno a gas <span class="hint">(%)</span></label>
+        <input id="rgas" type="number" inputmode="decimal" min="0" step="any" value="85">
+      </div>
+      <div>
+        <label for="pg">Prezzo gas <span class="hint">(€/Smc, tutto compreso)</span></label>
+        <input id="pg" type="number" inputmode="decimal" min="0" step="0.01" value="1.10">
+      </div>
+      <div>
+        <label for="pci">Energia del gas <span class="hint">(kWh per Smc)</span></label>
+        <input id="pci" type="number" inputmode="decimal" min="0" step="0.1" value="9.5">
+      </div>
+    </div>
+
+    <div class="results" aria-live="polite">
+      <div><small>Elettrico, all'anno</small><b id="r-el">–</b></div>
+      <div><small>A gas, all'anno</small><b id="r-gas">–</b></div>
+      <div><small id="l-diff">Differenza annua</small><b id="r-diff">–</b></div>
+      <div><small>Calore per l'acqua, all'anno</small><b id="r-heat">–</b></div>
+      <div><small>Elettricità consumata</small><b id="r-kwh">–</b></div>
+      <div><small>Gas consumato</small><b id="r-smc">–</b></div>
+    </div>
+    <p class="note">Tutti i valori inseriti sono indicativi e modificabili: i prezzi di 0,28 €/kWh e 1,10 €/Smc non sono dati ufficiali né aggiornati, sostituiscili con quelli della tua bolletta (totale pagato diviso consumo). La stima riguarda solo l'energia per scaldare l'acqua: non include costi fissi, acquisto, installazione o manutenzione dell'apparecchio.</p>
+  </form>
+
+  <h2>Come si calcola il costo dell'acqua calda</h2>
+  <p>Per scaldare un litro d'acqua di un grado servono circa <b>1,163 Wh</b> (è il calore specifico dell'acqua). L'energia necessaria ogni giorno è quindi <b>litri × (temperatura finale − temperatura in ingresso) × 1,163 Wh</b>. Moltiplicando per 365 si ottiene il calore che serve in un anno, uguale per entrambi gli apparecchi.</p>
+  <p>Lo scaldabagno elettrico trasforma quasi tutta l'elettricità in calore, ma il serbatoio disperde una parte dell'energia mentre l'acqua resta in attesa: per questo il rendimento complessivo predefinito è 90%. Quello a gas brucia metano: un metro cubo standard contiene circa 9,5 kWh, di cui una parte si perde con i fumi.</p>
+  <p>Esempio con i valori predefiniti: 150 litri × (40 − 15) °C × 1,163 Wh = circa 4,36 kWh al giorno, cioè circa 1592 kWh di calore all'anno. Con l'elettrico servono 1592 ÷ 0,90 ≈ 1769 kWh, che a 0,28 €/kWh costano circa 495 €. Con il gas servono 1592 ÷ (9,5 × 0,85) ≈ 197 Smc, che a 1,10 €/Smc costano circa 217 €. La differenza è di circa 278 € all'anno a favore del gas, con questi prezzi.</p>
+  <p>Il risultato cambia molto con il rapporto tra i due prezzi: se l'elettricità costa poco rispetto al gas, o se usi energia autoprodotta, il divario si riduce.</p>
+
+  <h2>Consigli pratici</h2>
+  <p>Per stimare i litri, considera che una doccia di qualche minuto usa spesso alcune decine di litri d'acqua miscelata: conta le docce della famiglia e aggiungi lavaggi a mano e lavelli. Con uno scaldabagno elettrico ad accumulo, impostare il termostato a una temperatura moderata riduce le dispersioni del serbatoio; un timer che lo accende solo nelle ore in cui serve l'acqua aiuta a non mantenerlo caldo inutilmente. Se la tua tariffa ha prezzi diversi per fascia oraria, programmare il riscaldamento nelle ore più economiche abbassa il costo. Un riduttore di flusso sulla doccia diminuisce i litri consumati con qualunque tipo di scaldabagno. Infine, isolare i tubi dell'acqua calda nei tratti più lunghi limita il calore perso lungo il percorso.</p>
+
+  <h2>Domande frequenti</h2>
+  <details><summary>Quanti litri di acqua calda usa in media una famiglia?</summary>
+    <p>Dipende molto dalle abitudini: numero di docce, durata, presenza di vasca. Come ordine di grandezza si usano spesso valori tra 40 e 60 litri a persona al giorno a circa 40 °C. Il modo più affidabile è stimare le tue docce e provare più valori nel calcolatore.</p></details>
+  <details><summary>Che temperatura dell'acqua in ingresso devo inserire?</summary>
+    <p>È la temperatura dell'acqua fredda dell'acquedotto, che varia con la stagione e la zona: d'inverno è più bassa, d'estate più alta. Un valore medio annuo intorno ai 12–15 °C è un punto di partenza ragionevole; se vuoi stimare solo i mesi freddi, abbassalo.</p></details>
+  <details><summary>Il calcolo vale anche per lo scaldabagno a pompa di calore?</summary>
+    <p>In modo approssimato sì: al posto del rendimento elettrico puoi inserire l'efficienza media dell'apparecchio espressa in percentuale (per esempio un'efficienza di 2,5 diventa 250%). Il dato dichiarato dal produttore è misurato in condizioni di prova, quindi il consumo reale può essere diverso.</p></details>
+</main>
+
+<footer class="site"><div class="wrap">
+  © <span id="year"></span> ConsumoChiaro · I risultati sono stime indicative e non sostituiscono la lettura della bolletta. · <a href="privacy.html">Privacy e cookie</a>
+</div></footer>
+<script src="common.js"></script>
+<script>
+live('f', () => {
+  const litri = val('litri'), pe = val('pe'), pg = val('pg'), pci = val('pci');
+  const rel = val('rel') / 100, rgas = val('rgas') / 100;
+  const tin = parseFloat(String(document.getElementById('tin').value).replace(',', '.'));
+  const dt = Math.max(0, val('tout') - (Number.isFinite(tin) ? tin : 0));
+  const heat = litri * dt * 1.163 / 1000 * 365;     // kWh di calore all'anno
+  const kwhEl = rel > 0 ? heat / rel : 0;
+  const smc = pci * rgas > 0 ? heat / (pci * rgas) : 0;
+  const costEl = kwhEl * pe, costGas = smc * pg;
+  const ok = rel > 0 && pci * rgas > 0;
+  put('r-heat', num(heat, 0) + ' kWh');
+  put('r-el', rel > 0 ? euro.format(costEl) : '–');
+  put('r-kwh', rel > 0 ? num(kwhEl, 0) + ' kWh' : '–');
+  put('r-gas', pci * rgas > 0 ? euro.format(costGas) : '–');
+  put('r-smc', pci * rgas > 0 ? num(smc, 0) + ' Smc' : '–');
+  if (ok) {
+    const diff = costEl - costGas;
+    put('l-diff', diff >= 0 ? 'Risparmio con il gas' : 'Risparmio con l\'elettrico');
+    put('r-diff', euro.format(Math.abs(diff)));
+  } else {
+    put('l-diff', 'Differenza annua');
+    put('r-diff', '–');
+  }
+});
+</script>
+</body>
+</html>
