@@ -3,7 +3,6 @@
 Quando una pagina è pubblicata, spostala in "Fatte" con la data.
 
 ## Da fare
-- Costo standby: quanto spendi con gli apparecchi in standby
 - Costo stufetta elettrica vs condizionatore in inverno
 - Rendimento fotovoltaico domestico: produzione e risparmio annuo
 - Costo bici / monopattino elettrico: ricarica e km
@@ -23,3 +22,4 @@ Quando una pagina è pubblicata, spostala in "Fatte" con la data.
 - 2026-11-14 Auto elettrica (auto-elettrica.html)
 - 2026-11-29 Pompa di calore vs caldaia a gas (pompa-di-calore.html)
 - 2026-12-04 Scaldabagno elettrico vs a gas (scaldabagno.html)
+- 2026-12-13 Costo standby (standby.html)

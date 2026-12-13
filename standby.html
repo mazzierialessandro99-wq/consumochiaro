@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quanto consuma lo standby – Calcolatore costo apparecchi in standby | ConsumoChiaro</title>
+<meta name="description" content="Calcola quanto spendi in bolletta per TV, decoder, router, microonde e caricabatterie lasciati in standby: consumo in kWh e costo al mese e all'anno.">
+<link rel="stylesheet" href="style.css">
+<style>
+  .sb td input { min-width: 3.6em; padding: 6px 8px; }
+  .sb td:first-child { font-size: .9rem; min-width: 7em; }
+  .sb th { font-size: .8rem; color: var(--muted); font-weight: 600; vertical-align: bottom; }
+  .sb td, .sb th { padding: 6px 4px; }
+  .sb td.num { white-space: nowrap; }
+  @media (max-width: 480px) {
+    #f.card { padding: 14px 10px; }
+    .sb td input { min-width: 2.9em; padding: 6px 5px; }
+    .sb td:first-child { font-size: .85rem; min-width: 5.5em; }
+    .sb td, .sb th { padding: 6px 2px; }
+    .sb td.num { font-size: .85rem; }
+  }
+</style>
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="logo" href="index.html">Consumo<span>Chiaro</span></a>
+  <nav>
+    <a href="elettrodomestici.html">Elettrodomestici</a>
+    <a href="condizionatore.html">Condizionatore</a>
+    <a href="auto-elettrica.html">Auto elettrica</a>
+    <a href="pompa-di-calore.html">Pompa di calore</a>
+    <a href="scaldabagno.html">Scaldabagno</a>
+  </nav>
+</div></header>
+
+<main class="wrap">
+  <h1>Quanto costa lo standby in bolletta</h1>
+  <p class="lead">Per ogni apparecchio che resta in standby o sempre collegato indica quanti ne hai, la potenza assorbita e le ore al giorno: il costo si aggiorna subito.</p>
+
+  <form id="f" class="card">
+    <div class="table-wrap">
+      <table class="sb">
+        <thead><tr>
+          <th>Apparecchio</th>
+          <th class="num">Quanti</th>
+          <th class="num">Watt standby</th>
+          <th class="num">Ore/ giorno</th>
+          <th class="num">€ all'anno</th>
+        </tr></thead>
+        <tbody>
+          <tr><td>Televisore</td>
+            <td><input id="n0" type="number" inputmode="decimal" min="0" step="1" value="1" aria-label="Televisore: quanti"></td>
+            <td><input id="w0" type="number" inputmode="decimal" min="0" step="any" value="1" aria-label="Televisore: watt in standby"></td>
+            <td><input id="h0" type="number" inputmode="decimal" min="0" max="24" step="any" value="20" aria-label="Televisore: ore al giorno"></td>
+            <td class="num" id="c0">–</td></tr>
+          <tr><td>Decoder / box TV</td>
+            <td><input id="n1" type="number" inputmode="decimal" min="0" step="1" value="1" aria-label="Decoder / box TV: quanti"></td>
+            <td><input id="w1" type="number" inputmode="decimal" min="0" step="any" value="5" aria-label="Decoder / box TV: watt in standby"></td>
+            <td><input id="h1" type="number" inputmode="decimal" min="0" max="24" step="any" value="21" aria-label="Decoder / box TV: ore al giorno"></td>
+            <td class="num" id="c1">–</td></tr>
+          <tr><td>Modem / router (sempre acceso)</td>
+            <td><input id="n2" type="number" inputmode="decimal" min="0" step="1" value="1" aria-label="Modem / router (sempre acceso): quanti"></td>
+            <td><input id="w2" type="number" inputmode="decimal" min="0" step="any" value="7" aria-label="Modem / router (sempre acceso): watt in standby"></td>
+            <td><input id="h2" type="number" inputmode="decimal" min="0" max="24" step="any" value="24" aria-label="Modem / router (sempre acceso): ore al giorno"></td>
+            <td class="num" id="c2">–</td></tr>
+          <tr><td>Forno a microonde con orologio</td>
+            <td><input id="n3" type="number" inputmode="decimal" min="0" step="1" value="1" aria-label="Forno a microonde con orologio: quanti"></td>
+            <td><input id="w3" type="number" inputmode="decimal" min="0" step="any" value="2" aria-label="Forno a microonde con orologio: watt in standby"></td>
+            <td><input id="h3" type="number" inputmode="decimal" min="0" max="24" step="any" value="24" aria-label="Forno a microonde con orologio: ore al giorno"></td>
+            <td class="num" id="c3">–</td></tr>
+          <tr><td>PC e monitor spenti ma in presa</td>
+            <td><input id="n4" type="number" inputmode="decimal" min="0" step="1" value="1" aria-label="PC e monitor spenti ma in presa: quanti"></td>
+            <td><input id="w4" type="number" inputmode="decimal" min="0" step="any" value="2" aria-label="PC e monitor spenti ma in presa: watt in standby"></td>
+            <td><input id="h4" type="number" inputmode="decimal" min="0" max="24" step="any" value="20" aria-label="PC e monitor spenti ma in presa: ore al giorno"></td>
+            <td class="num" id="c4">–</td></tr>
+          <tr><td>Impianto audio / soundbar</td>
+            <td><input id="n5" type="number" inputmode="decimal" min="0" step="1" value="1" aria-label="Impianto audio / soundbar: quanti"></td>
+            <td><input id="w5" type="number" inputmode="decimal" min="0" step="any" value="2" aria-label="Impianto audio / soundbar: watt in standby"></td>
+            <td><input id="h5" type="number" inputmode="decimal" min="0" max="24" step="any" value="22" aria-label="Impianto audio / soundbar: ore al giorno"></td>
+            <td class="num" id="c5">–</td></tr>
+          <tr><td>Caricabatterie lasciati in presa</td>
+            <td><input id="n6" type="number" inputmode="decimal" min="0" step="1" value="3" aria-label="Caricabatterie lasciati in presa: quanti"></td>
+            <td><input id="w6" type="number" inputmode="decimal" min="0" step="any" value="0.3" aria-label="Caricabatterie lasciati in presa: watt in standby"></td>
+            <td><input id="h6" type="number" inputmode="decimal" min="0" max="24" step="any" value="24" aria-label="Caricabatterie lasciati in presa: ore al giorno"></td>
+            <td class="num" id="c6">–</td></tr>
+          <tr><td>Altro apparecchio</td>
+            <td><input id="n7" type="number" inputmode="decimal" min="0" step="1" value="0" aria-label="Altro apparecchio: quanti"></td>
+            <td><input id="w7" type="number" inputmode="decimal" min="0" step="any" value="1" aria-label="Altro apparecchio: watt in standby"></td>
+            <td><input id="h7" type="number" inputmode="decimal" min="0" max="24" step="any" value="24" aria-label="Altro apparecchio: ore al giorno"></td>
+            <td class="num" id="c7">–</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <label for="p">Prezzo energia <span class="hint">(€/kWh)</span></label>
+    <input id="p" type="number" inputmode="decimal" min="0" step="0.01" value="0.28">
+
+    <div class="results" aria-live="polite">
+      <div><small>Potenza media sempre assorbita</small><b id="r-w">–</b></div>
+      <div><small>Consumo annuo</small><b id="r-kwh">–</b></div>
+      <div><small>Al mese</small><b id="r-month">–</b></div>
+      <div><small>All'anno</small><b id="r-year">–</b></div>
+    </div>
+    <p class="note">Gli apparecchi e i watt già inseriti sono solo esempi indicativi: l'assorbimento in standby cambia molto da un modello all'altro, quindi modifica o azzera le righe in base a ciò che hai in casa (per togliere un apparecchio metti 0 in "Quanti"; la riga "Altro apparecchio" serve per aggiungerne uno tuo). Il prezzo di 0,28 €/kWh non è un dato ufficiale né aggiornato: sostituiscilo con quello della tua bolletta.</p>
+  </form>
+
+  <h2>Come si calcola il costo dello standby</h2>
+  <p>Per ogni apparecchio si moltiplica il numero di pezzi per i watt assorbiti in standby e per le ore al giorno in cui resta in quello stato: si ottengono i wattora al giorno. Moltiplicando per 365 e dividendo per 1000 si passa ai kWh all'anno, che moltiplicati per il prezzo dell'energia danno il costo annuo.</p>
+  <p>Esempio con i valori predefiniti: un decoder che assorbe 5 W per 21 ore al giorno consuma 5 × 21 = 105 Wh al giorno, cioè 105 × 365 ÷ 1000 ≈ 38,3 kWh all'anno, circa 10,73 € a 0,28 €/kWh. Sommando tutte le righe dell'esempio si arriva a circa 447 Wh al giorno, pari a circa 163 kWh e 45,64 € all'anno: come avere una lampadina da circa 19 W accesa giorno e notte.</p>
+  <p>Il calcolatore mostra anche la "potenza media sempre assorbita": è il consumo giornaliero diviso 24 ore, utile per confrontarlo con la lettura del contatore di notte, quando quasi tutto è spento.</p>
+
+  <h2>Consigli pratici</h2>
+  <p>Il modo più semplice per misurare lo standby è una presa con misuratore di consumo: colleghi l'apparecchio spento e leggi i watt. In alternativa, di notte, con frigorifero e congelatore esclusi dal conto, puoi osservare il contatore per capire quanto assorbe la casa "a riposo". Le ciabatte con interruttore permettono di staccare insieme TV, decoder, console e impianto audio quando non li usi; i timer sono comodi per gli apparecchi che servono solo in certi orari. Prima di spegnere tutto, però, controlla il libretto: alcuni dispositivi, come decoder o router, potrebbero aver bisogno di restare collegati per aggiornamenti o per funzionare correttamente, e spegnere il router interrompe anche i servizi che passano dalla rete di casa. Infine, togli dalla presa i caricabatterie quando il telefono è carico: il risparmio per singolo pezzo è piccolo, ma è un'abitudine che non costa nulla.</p>
+
+  <h2>Domande frequenti</h2>
+  <details><summary>Quanto consuma un apparecchio in standby?</summary>
+    <p>Dipende dal modello e dall'età: molti apparecchi recenti assorbono meno di un watt, mentre decoder, apparecchi con orologio o display e dispositivi che restano connessi alla rete possono assorbire alcuni watt. L'unico modo per saperlo con precisione è misurarlo o leggere i dati tecnici del produttore.</p></details>
+  <details><summary>Conviene staccare la spina agli apparecchi?</summary>
+    <p>Per quelli che non usi per molte ore sì, perché il risparmio è certo e non richiede spese. Con i valori di esempio lo standby costa circa 46 € all'anno: anche dimezzarlo con una ciabatta con interruttore è un risparmio concreto. Lascia invece collegati gli apparecchi che devono restare attivi, come frigorifero, allarmi o router se ti servono.</p></details>
+  <details><summary>Il router e il frigorifero contano come standby?</summary>
+    <p>No. Il frigorifero lavora sempre e va calcolato come un elettrodomestico normale. Il router non è in standby ma sempre acceso: l'abbiamo inserito tra gli esempi perché consuma giorno e notte come gli apparecchi in standby, ma puoi azzerarlo se preferisci contare solo lo standby vero e proprio.</p></details>
+</main>
+
+<footer class="site"><div class="wrap">
+  © <span id="year"></span> ConsumoChiaro · I risultati sono stime indicative e non sostituiscono la lettura della bolletta. · <a href="privacy.html">Privacy e cookie</a>
+</div></footer>
+<script src="common.js"></script>
+<script>
+const ROWS = 8; // righe della tabella, valori indicativi modificabili
+live('f', () => {
+  const p = val('p');
+  let whDay = 0;
+  for (let i = 0; i < ROWS; i++) {
+    const wh = val('n' + i) * val('w' + i) * Math.min(val('h' + i), 24);
+    whDay += wh;
+    put('c' + i, euro.format(wh * 365 / 1000 * p));
+  }
+  const kwhYear = whDay * 365 / 1000;
+  put('r-w', num(whDay / 24, 1) + ' W');
+  put('r-kwh', num(kwhYear, 0) + ' kWh');
+  put('r-month', euro.format(kwhYear / 12 * p));
+  put('r-year', euro.format(kwhYear * p));
+});
+</script>
+</body>
+</html>
